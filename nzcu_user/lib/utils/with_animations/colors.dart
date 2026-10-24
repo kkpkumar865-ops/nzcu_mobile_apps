@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const Color primaryRed2 = Color(0xFFE65555);
+  static const Color primaryblue = Color.fromRGBO(38, 227, 221, 1);
+  static const Color primaryblue2 = Color.fromRGBO(188, 241, 239, 1);
+  static const Color lightGray = Color(0xFFF2F2F2);
+  static const Color darkGray = Color(0xFF4F4F4F);
+  static const Color mediumGray = Color(0xFF828282);
+  static const Color white = Colors.white;
+  static const Color black = Colors.black;
+  static const Color green = Color(0xFF27AE60);
+  static const Color red = Color(0xFFEB5757);
+  static const Color yellow = Color.fromRGBO(254, 188, 47, 1);
+  static const Color mediumYellow = Color.fromRGBO(254, 216, 135, 1);
+  static const Color blue = Color.fromRGBO(67, 154, 254, 1);
+
+  static const Color lightYellow = Color.fromRGBO(255, 242, 213, 1);
+}
